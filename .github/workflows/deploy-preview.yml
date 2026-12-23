@@ -37,6 +37,8 @@ jobs:
           mkdir -p public
           cp -a source/. public/
           rm -rf public/.git public/.github
+          cp public/index.html public/app.html
+          cp demo/index.html public/index.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
